@@ -3,4 +3,4 @@
 
 ### Part A
 
-* [Initial Ideas]()
+* [Initial Ideas](https://github.com/sachsom95/PoseMan/wiki/Ideas#introduction)
